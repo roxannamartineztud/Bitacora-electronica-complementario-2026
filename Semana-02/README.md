@@ -1,4 +1,4 @@
-# aprender a programar en processing
-## conociendo programando
-###tareas
-###reflexión
+# Aprender a programar en processing
+## Conociendo programando
+### Tareas
+### Reflexión
