@@ -8,3 +8,14 @@
 - escribir análogo (valores grises), o valores entre 0 y 255(en 8 bit): botonRandomIF.ino
 - *Solo se puede escribir v.análogos en los pines que tienen una virgulilla: 3,5,6,9,10 y 11
 - Teoría de arduino(un microcontrolador digital) https://programarfacil.com/blog/arduino-blog/pwm-com-arduino-analogico
+###*Uso de potenciómetro
+ - uso de ENTRADAS analógicas con los pines AO-A5 mismo que que una resistencia variable
+ - int valorPot;// crear variable donde guardamos el valor del pot
+ - //se actualiza el valor en voidloop(){
+ - valorPot =analogRead(potPin) }
+ - tutorial similar usado Serial.begin(9600);  
+    # Proxima clase : htpps://eloctavobit.com/lenguaje-programacion-parra-arduino/analogread
+ - implementación dividir por 4 el valor de la entrada, (rango era de 0 y 1023 y salida de 0 a255
+ - reemplazamos potenciómetro por una resistencia dependiente de la luz(LDR) con ayuda de una de 10K
+ - implementación de ldr-led-invertido.ino, se logra bajar luz, se prendiera más el led
+ - ejemplo variación de luz: htpps://programarfacil.com//blog/arduino-blog/ldr-arduino/
