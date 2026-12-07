@@ -3,7 +3,7 @@
 - Metáfora de la caja negra (input: sensor, perilla, potenciometro,/caja negra arduino/, oupput actuador: luz,sonido, movimiento, olor
 - Interfaz como el mundo interactuá con cosas
 - descargar software que nos permitirá programar arduino
-  ### comenzamos a programar lenguaje arduino: void setup();{, }, void loop();{,}, digitalWrite();, delay();
+  ### comenzamos a programar lenguaje arduino: void setup();{ }, void loop();{}, digitalWrite();, delay();
   - revisamos el código: hay que decir que arduino UNO tenemos , el puerto (com1, com2,com3 o com4)
   - */ ´para hacer comentarios, // comentarios de lo que vamos hacer o lo que queremos que haga
   - * Computador es necesario para subir el código al arduino, arduino puede funcionar desconectado del computador
