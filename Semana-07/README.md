@@ -21,7 +21,8 @@ palabras claves o conceptos: Voltaje (1,5v), Caudal (altura ,posición), Resiste
 - un lado va con la pata positiva del Led con la resistencia (en el lado en forma de la misma linea)
 - cables van de un pin del arduino a la resistencia a la pata que no esta con el led
 - 
-
+## Aplicamos códigos para clave morse usando encendido y apagado del led (punto, raya) buscar código morse
+## tarea escribir algo en morse aplicar lo aprendido en la clase
 ## Reflexiones
 Tengo que tener un computador donde poder trabajar en clase. Para esto tengo un netbook que debo preparar y descargar lo que necesita según año.
 Con este puedo realizar tareas y sobretodo aprender.
