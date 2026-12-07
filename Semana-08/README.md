@@ -18,4 +18,11 @@
  - implementación dividir por 4 el valor de la entrada, (rango era de 0 y 1023 y salida de 0 a255
  - reemplazamos potenciómetro por una resistencia dependiente de la luz(LDR) con ayuda de una de 10K
  - implementación de ldr-led-invertido.ino, se logra bajar luz, se prendiera más el led
- - ejemplo variación de luz: htpps://programarfacil.com//blog/arduino-blog/ldr-arduino/
+ - ejemplo variación de luz: httpps://programarfacil.com/blog/arduino-blog/ldr-arduino/
+   #Tarea
+   Hacer que la lectura del LDR dependa si hay un botón apretado. Si no que la intensidad de la luz no se vea afectada por la lectura del LDR
+
+   #Reflexión
+   Esto lo realice en casa primero yo sola y luego pedí ayuda a mi profe personal,jiji.
+   Funciona, pero es importante meterse en la programación de los códigos para que se quede guardado el aprendizaje.
+   #Debo seguir metiendo manos en arduino y en el compu programando 
