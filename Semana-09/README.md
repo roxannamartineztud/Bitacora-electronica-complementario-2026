@@ -12,3 +12,10 @@
   - https://jav.gituhb.io/image2cpp/
   - https://gituhb.com/adafruit/adafruit_ssd1306
   - https://afel.cl/products/pantalla-lcd-oled-azul-y-amarillo-0-96
+  ### Códigos en clase
+  - miPrimerSerialPrint.ino
+  - mi primera pantalla
+  - pantalla-potenciometro
+  - pantalla-bob.ino
+  - proyecto de bob: ./bob-pantalla
+  - proyecto de bob post claude: ./bob-pantalla-claudeado
