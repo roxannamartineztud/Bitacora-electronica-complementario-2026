@@ -1,5 +1,5 @@
 # Clase 07 - 23 septiembre
-## Aprender como es y que puede hacer un Arduino, que es análogo y digital, programación 1 y 0
+## Aprender como es y que puede hacer un Arduino, que es análogo y digital, programación 1 y 0, componentes, pines, entradas, salidas
 - Metáfora de la caja negra (input: sensor, perilla, potenciometro,/caja negra arduino/, oupput actuador: luz,sonido, movimiento, olor
 - Interfaz como el mundo interactuá con cosas
 - descargar software que nos permitirá programar arduino
@@ -13,6 +13,14 @@
   - dentro de void loop(){ va digitalWrite();
 * armar un circuito
 ### Usar la protoboard: resistencia, led, cables, 
+## Aprendimos de electricidad
+palabras claves o conceptos: Voltaje (1,5v), Caudal (altura ,posición), Resistencia, corriente (voltaje/resistencia=)  *Ley de Ohm
+- corriente se mide en amperes 
+- Led pata negativa y positiva, aprendemos a reconocer el lado plano es el negativo y la pata larga es positivo, si se conecta al revés no prende
+- resistencia sus patas va en dos bloques distintos
+- un lado va con la pata positiva del Led con la resistencia (en el lado en forma de la misma linea)
+- cables van de un pin del arduino a la resistencia a la pata que no esta con el led
+- 
 
 ## Reflexiones
 Tengo que tener un computador donde poder trabajar en clase. Para esto tengo un netbook que debo preparar y descargar lo que necesita según año.
