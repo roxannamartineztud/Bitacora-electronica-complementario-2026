@@ -1,7 +1,13 @@
 # Clase 01- 5 agosto
 ## Presentación del curso
+Lo que vamos a ver lenguaje de programación, para entre algunas cosas dibujar, interactuar con elementos que se relacionan con las tecnologías y que podemos sumar a diferentes materialidades (todo es arte)
 ## Materiales
 ### Lista de materiales
 Kit de arduino, pantalla oled, 2 potenciometros 100K, motorreductor DC, encoder rotatorio, transistor mosfet
 ### Tarea
+Crearse una cuenta en github.com
+crear repositorio de bitácora del curso complementario segundo semestre 2026
+En la presentación del repositorio me falta subir una imagen de una obra, la tenia pero no la pude subir
+En lo de mencionar 3 tecnologías no sabia nada pero ahora puedo mencionar pantallas oled, processing, led, podria mencionar varios, los sensores de movimiento y motores, me intereso mucho lo de movimiento y sonido mucho sonido como el artista sueco  Zimoun  
 ### Reflexión
+En este momento es cuando este curso se vuelve todo un desafío en mi caso particular (soy la anomalía del sistema)  se me mueve la imaginación, 
