@@ -4,8 +4,8 @@
 - Conceptualización
 - Diagrama de flujo
 - Boceto de instalación
-## Con lo anterior realizo esta parte:
-# Caja muuusical
+## De lo solicitado se desprende:
+# Caja muuusical o mu griega son títulos propuestos 
 
 - Mi obra trata sobre una instalación de arte sonoro interactiva que propone dos formas de diálogo: entre las cajas y con el público. Utilizando un microcontrolador Arduino UNO y un motor vibrador por cada caja, elaboradas con dos envases de leche líquida reciclados, el sistema genera sonidos rítmicos y caóticos al hacer vibrar los objetos en su interior. Estos los recolecté de mis pertenencias, todos son metálicos (botones, carros de cierre, cucharas).
   
