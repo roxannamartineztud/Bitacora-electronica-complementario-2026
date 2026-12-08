@@ -36,11 +36,28 @@
 **Motores vibradores:**
 <img src="motores vibradores.jpeg" width="400">
 
+**Arduino UNO:**
+<img src="Arduino UNO.jpeg" width="400">
+
+**Protoboard:**
+<img src="protoboard.jpeg" width="400">
+
 **Fuente de poder 5v:**
 <img src="Fuente.jpeg" width="400">
 
-**Arnés de cables entre Arduino y tarjeta:**
+*Arnés de cables:**
 <img src="Arnés de cables.jpeg" width="400">
+
+**Tarjeta:**
+<img src="Tarjeta.jpeg" width="400">
+
+**Ayuda:**
+<img src="Ayuda.jpeg" width="400">
+
+**Ayuda tarjeta:**
+<img src="Ayuda tarjeta.jpeg" width="400">
+
+
 ## Montaje y Pruebas
 
 Así quedó la conexión en la protoboard:
