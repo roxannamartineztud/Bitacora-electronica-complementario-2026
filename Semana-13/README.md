@@ -12,7 +12,7 @@
 - Tengo que hacer mejoras a la conexión del motor esta inestable, el profesor me explica:
 -  como unir los cables con la cinta negra eléctrica
 - recomienda que cambie el sensor por una coreografía con diversas velocidades
-- aprender que el sensor que mostré no es de movimiento es de acercamiento
+- aprender que el sensor que mostré se le llama infrarrojo es de aproximación
 - Además, pensando en el nombre me propone usar la m griega haciendo referencia a muuu
 
   # Reflexión
@@ -20,4 +20,4 @@
   - Sin embargo, cuando lo comente con el profe me dijo igual puede haber una critica, me hizo pensar y claro tiene razón mucha razón
   - Hay una critica al silencio, recordé a mi abuela paterna que siempre decía cuando los adultos se enojaban porque molestaba el ruido de los niños jugando (gritos, risas fuertes en el campo) ella se reía y disfrutaba decía: déjenlos están vivos y sanos. Con eso me quedo.
 
-     - Debo trabajar, y pedir ayuda para lograrlo , por suerte tengo cerca un profe personal.
+     - Debo decidir que quiero hacer, entenderlo, trabajar, y pedir ayuda para lograrlo , por suerte tengo cerca un profe personal. Es poco el tiempo que queda y se vienen todos los trabajos de fin de semestre, espero lograrlo!!!
