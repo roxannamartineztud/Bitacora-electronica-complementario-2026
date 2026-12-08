@@ -45,7 +45,7 @@
 **Fuente de poder 5v:**
 <img src="Fuente.jpeg" width="400">
 
-*Arnés de cables:**
+**Arnés de cables:**
 <img src="Arnés de cables.jpeg" width="400">
 
 **Tarjeta:**
