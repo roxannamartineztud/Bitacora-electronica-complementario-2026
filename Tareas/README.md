@@ -1,6 +1,8 @@
 # Todo lo que hice en este semestre aprender:
 
 - Lenguajes de programación
+- Circuitos
+- Protoboard
 - Arduino
 - Pantalla Oled
 - Sensores, actuadores
