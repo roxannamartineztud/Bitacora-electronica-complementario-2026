@@ -1,3 +1,4 @@
+
 # Entrega final 
 ## Registro 
 - Descripción
@@ -34,6 +35,7 @@
 ![Sensor ultrasónico](sensor%20ultrasonico.jpeg)
 
 **Motores vibradores:**
+<img width="1200" height="961" alt="motores vibradores" src="https://github.com/user-attachments/assets/ef576f4a-123d-41d0-a8d8-f66e22cb6821" />
 
 **Fuente de poder 5v:**
 
