@@ -1,4 +1,9 @@
-# Todo lo que hice en este semestre.
+# Todo lo que hice en este semestre aprender:
 
-## Aprendiendo
-- 
+- Lenguajes de programación
+- Arduino
+- Pantalla Oled
+- Sensores, actuadores
+- Afel 
+- Constructivismo Ruso
+- Computador aplicaciones 
