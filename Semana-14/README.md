@@ -39,9 +39,9 @@ Así quedó la conexión en la protoboard:
 ![Montaje en protoboard](protoboard.jpeg)
 
 ### Videos de prueba
-*Prueba 1:* <video src="pruebas.mp4" controls width="609"></video>
+*Prueba 1:* [Haz clic aquí para ver el Video 1](pruebas.mp4)
 
-*Prueba 2:* <video src="pruebas%202.mp4" controls width="900"></video>
+*Prueba 2:* [Haz clic aquí para ver el Video 2](pruebas%202.mp4)
 
 
 
