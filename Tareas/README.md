@@ -14,4 +14,4 @@ Estoy contenta con este recorrido de conocimiento que era un poco familiar (mari
 
 Quiero seguir aprendiendo y hacer más.
 
-Muchas gracias al profesor Matías Serrano y todos mis compañeros quienes tuvieron paciencia para explicarme, ayudarme y sobretodo animarme. Fue un privilegio para mí poder estar con ellos, más allá de la diferencia etaria y año de universidad. Muchas gracias les deseo lo mejor!1
+Muchas gracias al profesor Matías Serrano y todos mis compañeros quienes tuvieron paciencia para explicarme, ayudarme y sobretodo animarme. Fue un privilegio para mí poder estar con ellos, más allá de la diferencia etaria y año de universidad. Muchas gracias les deseo lo mejor!!
