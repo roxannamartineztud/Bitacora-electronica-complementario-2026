@@ -40,10 +40,9 @@ Así quedó la conexión en la protoboard:
 
 ### Videos de prueba
 *Prueba 1:* 
-https://github.com/user-attachments/assets/bf67f8a5-ffee-464c-9669-e2c9b3ec25e6
+
 
 *Prueba 2:* 
-https://github.com/user-attachments/assets/3ac5a06f-d54d-4c05-bb50-19f2d7d11c8e
 
 
 
