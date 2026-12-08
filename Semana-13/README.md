@@ -18,4 +18,5 @@
   - El cambio del proyecto gatillo en mi manera de pensar el arte como critica para que no sea decoración. En la clase de mediosII antes de esta estuve experimentando y eso me llevo a que se puede disfrutar mucho haciendo arte.
   - Sin embargo, cuando lo comente con el profe me dijo igual puede haber una critica, me hizo pensar y claro tiene razón mucha razón
   - Hay una critica al silencio, recordé a mi abuela paterna que siempre decía cuando los adultos se enojaban porque molestaba el ruido de los niños jugando (gritos, risas fuertes en el campo) ella se reía y disfrutaba decía: déjenlos están vivos y sanos. Con eso me quedo.
-    - Debo trabajar, y pedir ayuda para lograrlo , por suerte tengo cerca un profe personal.
+
+     - Debo trabajar, y pedir ayuda para lograrlo , por suerte tengo cerca un profe personal.
