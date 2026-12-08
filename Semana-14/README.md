@@ -33,6 +33,13 @@
 **Sensor Ultrasónico de Distancia:**
 ![Sensor ultrasónico](sensor%20ultrasonico.jpeg)
 
+**Motores vibradores:**
+
+**Fuente de poder 5v:**
+
+**Arnés de cables entre Arduino y tarjeta:**
+
+**Tarjeta con sensor ultrasónico y mosfets, resistencias:**
 ## Montaje y Pruebas
 
 Así quedó la conexión en la protoboard:
