@@ -29,6 +29,7 @@
 ## componentes utilizados
 **Sensor Infrarrojo de proximidad:**
 ![Sensor infrarrojo](sensor%20infrarojo.jpeg)
+
 **Sensor Ultrasónico de Distancia:**
 ![Sensor ultrasónico](sensor%20ultrasonico.jpeg)
 
