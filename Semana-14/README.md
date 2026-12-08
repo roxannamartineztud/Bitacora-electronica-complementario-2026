@@ -25,3 +25,28 @@
   - El motor presenta inestabilidad por mal conexión. La solución me la explica el profesor encintar las uniones
   - El sensor infrarrojo de proximidad no funciono. Cambie por un sensor ultrasónico de distancia, el cuál si funciono muy bien para lo que deseaba lograr
   - 
+
+## componentes utilizados
+**Sensor Infrarrojo de proximidad:**
+![Sensor infrarrojo](sensor%20infrarojo.jpeg)
+**Sensor Ultrasónico de Distancia:**
+![Sensor ultrasónico](sensor%20ultrasonico.jpeg)
+
+## Montaje y Pruebas
+
+Así quedó la conexión en la protoboard:
+
+![Montaje en protoboard](protoboard.jpeg)
+
+### Videos de prueba
+
+*Prueba 1:*
+<video src="pruebas.mp4" controls width="600"></video>
+
+*Prueba 2:*
+<video src="pruebas%202.mp4" controls width="600"></video>
+
+
+
+
+
