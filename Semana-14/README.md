@@ -41,6 +41,7 @@ Así quedó la conexión en la protoboard:
 ### Videos de prueba
 *Prueba 1:* 
 https://github.com/user-attachments/assets/153436d3-42fa-4e91-9f52-aaf9f6d71eef
+
 *Prueba 2:* 
 https://github.com/user-attachments/assets/131cef2b-23ec-420c-b555-b62e5529c629
 
