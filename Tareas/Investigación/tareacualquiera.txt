@@ -1,0 +1,141 @@
+Tarea de investigar sobre sobre sensores y actuadores
+
+Sensor de Ultrasonico HC-SR04
+Precio habitual $1,500 
+Los ultrasonidos son señales acústicas cuyas frecuencias están por encima del rango de frecuencias sensibles al oí­do humano. Los sensores de ultrasonidos son capaces de medir la distancia a la que están respecto a un objeto por medio de un sistema de medición de ecos.
+Estos sensores está formados por un transductor que emite un pulso corto de energí­a ultrasónica, cuando el pulso es reflejado por un objeto, el sensor captura el eco producido por medio de un receptor, y mediante un sistema de tratamiento de la señal, calcula la distancia a la que está de dicho objeto.
+Debido a sus caracterí­sticas, se pueden encontrar sensores de ultrasonidos en aplicaciones como medición de nivel (en tanques que contienen diferentes productos en forma lí­quida), control de colisiones en sistemas de aparcamiento, control de posición en campos como robótica, industria del plástico, control de llenado de tanques.
+Las principales ventajas de estos sensores se basan en que no necesitan contacto fí­sico para poder detectar objetos, tienen una buena relación de calidad-precio y en comparación con otras tecnologí­as, los dispositivos basados en ultrasonidos son compactos y livianos. El HC-SR04 está formado por un emisor y un receptor de ultrasonidos que opera a una frecuencia de 40kHz. El sensor se alimenta a 5V, por lo que se puede alimentar directamente desde Arduino, y puede llegar a detectar objetos hasta 5 metros con una resolución de 1cm.
+
+Características:
+
+- Modelo: HC-SR04
+- Voltaje de entrada: 5V
+- Corriente estática: <2mA
+- Frecuencia de operación: 20KHz-400KHz
+- Ángulo sensor: <15°
+- Distancia de detección: 2cm~450cm
+- Precisión: 0.3cm
+- Entrada de señal de disparo: 10us impulso TTL
+- Tamaño: 4.5cm x 2.0cm x 1.3cm
+
+
+
+Sensor de Temperatura y Humedad DHT11
+Precio habitual $2,300 
+
+El DHT11 es un sensor de temperatura y humedad digital de bajo costo. Utiliza un sensor capacitivo de humedad y un termistor para medir el aire circundante, y muestra los datos mediante una señal digital en el pin de datos (no hay pines de entrada analógica). Es bastante simple de usar, pero requiere sincronización cuidadosa para tomar datos. El único inconveniente de este sensor es que sólo se puede obtener nuevos datos una vez cada 2 segundos, así que las lecturas que se pueden realizar serán mínimo cada 2 segundos.
+
+En comparación con el DHT22, este sensor es menos preciso, menos exacto y funciona en un rango más pequeño de temperatura / humedad, pero su empaque es más pequeño y menos caro.
+
+Características:
+
+- Alimentación: 3Vdc ≤ Vcc ≤ 5Vdc
+
+- Rango de medición de temperatura: 0 a 50 °C
+
+- Precisión de medición de temperatura: ±2.0 °C .
+
+- Resolución Temperatura: 0.1°C
+
+- Rango de medición de humedad: 20% a 90% RH.
+
+- Precisión de medición de humedad: 4% RH.
+
+- Resolución Humedad: 1% RH
+
+- Tiempo de sensado: 1 seg.
+
+Incluye Cable de Conexión
+
+
+
+Encoder rotatorio KY-040 360 grados
+Precio habitual $2,000 
+
+
+embebidos.
+Selección de opciones y búsqueda de archivos en dispositivos.
+Navegación de menús en pantallas LCD u OLED.
+
+
+
+Micro Servomotor SG90
+Precio habitual $1,990 
+
+
+
+El servo SG90 Tower Pro es un micro servo de alta calidad y tamaño compacto, ideal para proyectos de robótica, aeromodelismo y automatización. Su bajo consumo lo hace perfecto para aprendizaje y prototipado, permitiendo su uso directo con placas Arduino o similares alimentadas por USB.
+
+Es compatible con la mayoría de microcontroladores y sistemas de radio control comerciales, destacando por su buena relación entre torque, velocidad y peso, especialmente en aplicaciones de modelismo aéreo.
+
+Características principales:
+
+    Modelo: Tower Pro SG90
+    Velocidad: 0.10 s/60° - 4.8 V
+    Torque: 1.8 Kg·cm - 4.8 V
+    Voltaje de funcionamiento: 3.0 – 7.2 V
+    Ángulo de rotación: 90° por lado (180° total)
+    Ancho de pulso: 500 – 2400 µs
+    Temperatura de operación: -30 °C a 60 °C
+    Longitud del cable: 24.5 cm
+
+Aplicaciones recomendadas:
+
+    Proyectos de robótica educativa
+    Controles mecánicos simples
+    Vehículos a radiocontrol
+    Simulación de articulaciones o movimientos angulares
+    Automatización con Arduino o ESP32
+
+
+Joystick Palanca de Mando
+Precio habitual $2,000 
+
+
+Este Módulo de Joystick Analógico es un componente esencial para añadir control de movimiento preciso a tus proyectos de electrónica. Proporciona dos salidas analógicas para detectar la posición en los ejes X e Y, y una salida digital que se activa al presionar la palanca como un pulsador. Su diseño compacto y sus pines de conexión estándar facilitan la integración con microcontroladores como Arduino, ESP32 o Raspberry Pi. Es la solución ideal para controlar robots, navegar por menús o crear tus propias interfaces de control personalizadas.
+
+Características:
+
+    Voltaje de Operación: 5V DC.
+    Señales de Salida: 2 analógicas (ejes X/Y) y 1 digital (pulsador SW).
+    Ejes de Control: 2 ejes analógicos (X, Y) y 1 pulsador integrado (eje Z).
+    Resistencia de Potenciómetros: 10 kOhms en cada eje.
+    Conexión: 5 pines estándar con espaciado de 2.54 mm (GND, +5V, VRx, VRy, SW).
+    Dimensiones: 37 x 25 x 32 mm.
+
+Aplicaciones recomendadas:
+
+    Control de brazos robóticos y vehículos a control remoto (RC).
+    Creación de mandos de videojuegos o controles personalizados.
+    Navegación de menús en pantallas LCD y OLED.
+    Control de cámaras PTZ (Pan-Tilt-Zoom).
+
+
+
+Modulo Microfono Amplificador MAX4466
+Precio habitual $2,990 
+
+Este módulo incorpora un micrófono electret de 20KHz amplificado por el MAX4466, un chip diseñado específicamente para la tarea de preamplificar micrófonos. Este op-amp tiene excelente rechazo de ruido por fuente de poder.
+En la parte posterior cuenta con un pequeño potenciometro para ajustar la ganancia de 25x a 125x, la salida del op-amp es riel a riel, por lo que a máxima ganancia puede llegar a 5Vpp.
+Para su uso se recomienda usar la fuente mas estable y limpia (la de 3.3V en Arduino), la salida de audio saldrá por el pin OUT, que podrá ser leído con la entrada ADC del microcontrolador que se esté usando. La onda de salida tiene un offset de Vcc/2 y en un ambiente de silencio la salida será un voltaje estable de Vcc/2, es una salida con acoplamiento DC, si la entrada de audio requiere un acoplamiento AC puedes agregar un capacitor de 100uF en serie entre la salida OUT y la entrada de tu sistema.
+La salida no está amplificada para una potencia mayor que para los audífonos mas pequeños, si necesitas conectarlo a parlantes necesitarás un amplificador.
+
+Características: 
+
+- Voltaje de Operación: 2.4 - 5.5V DC
+- Micrófono electret
+- Ratio de rechazo de fuente de poder: 112dB
+- Salida Riel a riel
+
+
+
+
+
+
+
+
+
+
+
+
