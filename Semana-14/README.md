@@ -24,7 +24,10 @@
   ## Fracasos y soluciones:
   - El motor presenta inestabilidad por mal conexión. La solución me la explica el profesor encintar las uniones
   - El sensor infrarrojo de proximidad no funciono. Cambie por un sensor ultrasónico de distancia, el cuál si funciono muy bien para lo que deseaba lograr
-  - 
+  - Tenía solo un sensor vibrador, y me faltaba uno, en realidad dos porque en un principio iban a ser tres cajas, pero por falta de tiempo solo alcance al mínimo que se necesitaba para lograr, es decir dos cajas. El motor que faltaba mi personal pego un cartón piedra sobre un motor giratorio y resulto uno casero.
+  - No pensé en el montaje y ni siquiera converse con el profesor en la presentación del proyecto, tenia la idea de colocar cajas en la pared, pero por lo de la fuente y circuito, peso, tuve que hacer con una caja que tenia, la pinte de negro solamente y tendría que ir en una superficie.
+  - Por falta de tiempo y sobretodo mi falta de organización me llevo a pedir ayuda en la creación de una tarjeta para que funcione. Hay imágenes.
+    
 
 ## componentes utilizados
 **Sensor Infrarrojo de proximidad:**
@@ -70,6 +73,9 @@ https://github.com/user-attachments/assets/153436d3-42fa-4e91-9f52-aaf9f6d71eef
 
 *Prueba 2:* 
 https://github.com/user-attachments/assets/131cef2b-23ec-420c-b555-b62e5529c629
+
+##Reflexiones
+Estoy en nerviosismo, porque se que puedo llegar a la entrega, pero no en un 100%, o como me gustaría. Se que me voy a tener que aplicar más en los tiempos, organización, y no trabajar a últimos días. Tengo que aprender sobre el montaje, voy a investigar más, pero no quiero pensar en una idea después de saber donde o como montaje.
 
 
 
