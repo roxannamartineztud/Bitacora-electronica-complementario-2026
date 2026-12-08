@@ -28,19 +28,19 @@
 
 ## componentes utilizados
 **Sensor Infrarrojo de proximidad:**
-![Sensor infrarrojo](sensor%20infrarojo.jpeg)
+<img src="sensor infrarrojo.jpeg" width="400">
 
 **Sensor Ultrasónico de Distancia:**
-![Sensor ultrasónico](sensor%20ultrasonico.jpeg)
+<img src="sensor ultrasónico.jpeg" width="400">
 
 **Motores vibradores:**
-![Motores vibradores](motores%20vibradores.jpeg)
+<img src="motores vibradores.jpeg" width="400">
 
 **Fuente de poder 5v:**
+<img src="Fuente.jpeg" width="400">
 
 **Arnés de cables entre Arduino y tarjeta:**
-
-**Tarjeta con sensor ultrasónico y mosfets, resistencias:**
+<img src="Arnés de cables.jpeg" width="400">
 ## Montaje y Pruebas
 
 Así quedó la conexión en la protoboard:
