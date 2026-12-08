@@ -1,4 +1,3 @@
-
 # Entrega final 
 ## Registro 
 - Descripción
@@ -35,7 +34,7 @@
 ![Sensor ultrasónico](sensor%20ultrasonico.jpeg)
 
 **Motores vibradores:**
-![Motores vibradores](motores vibradores.jpeg)
+![Motores vibradores](motores%20vibradores.jpeg)
 
 **Fuente de poder 5v:**
 
