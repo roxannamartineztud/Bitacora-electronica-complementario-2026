@@ -79,6 +79,15 @@ https://github.com/user-attachments/assets/131cef2b-23ec-420c-b555-b62e5529c629
 **proceso cajas:**
 <img src="proceso cajas.jpeg" width="400">
 
+**proceso cajas 2:**
+<img src="proceso cajas 2.jpeg" width="400">
+
+**objetos 1:**
+<img src="objetos 1.jpeg" width="400">
+
+**objetos 2:**
+<img src="objetos 2.jpeg" width="400">
+
 
 ##Reflexiones
 
