@@ -76,8 +76,8 @@ https://github.com/user-attachments/assets/131cef2b-23ec-420c-b555-b62e5529c629
 
 ### Imágenes de cajas
 
-**Ayuda tarjeta:**
-<img src="Ayuda tarjeta.jpeg" width="400">
+**proceso cajas:**
+<img src="proceso cajas.jpeg" width="400">
 
 
 ##Reflexiones
