@@ -1,4 +1,5 @@
-# Entrega final 
+# Procesos para la entrega final 
+
 ## Registro 
 - Descripción
 - Conceptualización
@@ -94,6 +95,7 @@ https://github.com/user-attachments/assets/131cef2b-23ec-420c-b555-b62e5529c629
 
 Estoy en nerviosismo, porque se que puedo llegar a la entrega, pero no en un 100%, o como me gustaría. Se que me voy a tener que aplicar más en los tiempos, organización, y no trabajar a últimos días. Tengo que aprender sobre el montaje, voy a investigar más, pero no quiero pensar en una idea después de saber donde o como montaje.
 
+Me falta el flujo de diagrama y el boceto de instalación
 
 
 
