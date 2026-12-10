@@ -6,7 +6,7 @@
 #define caja2   6
 #define TRIG_PIN 4
 #define ECHO_PIN 3
-const int UMBRAL = 60;   //treinta cm para detectar a alguien
+const int UMBRAL = 60;   //sesenta cm para detectar a alguien
 
 //sensor HC-SR04:
 int medirDistancia() {
